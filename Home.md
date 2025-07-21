@@ -3,6 +3,15 @@
 **Scope:** Single GitHub repository, closed issues only  
 **Review Model:** Human-in-the-loop (HITL) review for all AI outputs
 
+### 📘 Table of Contents
+- [🌟 Overview](#-overview)
+- [🧩 Feature 1: Contribution Summarization](#-feature-1-contribution-summarization)
+- [🧩 Feature 2: Skill Label Suggestion](#-feature-2-skill-label-suggestion)
+- [🧩 Feature 3: Skill Coverage Dashboard](#-feature-3-skill-coverage-dashboard)
+- [🔎 Human-in-the-Loop (HITL) Review](#-human-in-the-loop-hitl-review)
+- [🛠️ Implementation Phase: Proof of Concept (POC)](#️-implementation-phase-proof-of-concept-poc)
+- [🔁 Next Phase (Post-POC)](#-next-phase-post-poc)
+
 ---
 
 ## 🌟 Overview
