@@ -21,6 +21,20 @@ This tool uses AI and the GitHub API to:
 3. **Populate a skill dashboard** for each GitHub user to show earned vs. unearned skills based on tagged issues they’ve contributed to.
 
 ---
+### ⭐ What is the STAR Method?
+
+The **STAR method** is a structured format used to describe accomplishments clearly and concisely. It’s especially effective in resumes, performance reviews, and AI-generated contribution summaries.
+
+**STAR** stands for:
+
+- **S – Situation**: What was the context or background?
+- **T – Task**: What responsibility or challenge did the person face?
+- **A – Action**: What steps did they take to address it?
+- **R – Result**: What was the outcome or impact?
+
+> Example: “Coordinated migration of 50+ issues to GitHub Projects (Action) to streamline team workflow (Task) during a repo consolidation (Situation), improving sprint planning efficiency by 30% (Result).”
+
+---
 
 ## 🧩 Feature 1: Contribution Summarization
 **Goal:** Provide a concise, resume-style summary of each person’s contributions to an issue, including activity on any associated PRs.
