@@ -11,7 +11,7 @@
 - [🔎 Human-in-the-Loop (HITL) Review](#-human-in-the-loop-hitl-review)
 - [🛠️ Implementation Phase: Proof of Concept (POC)](#️-implementation-phase-proof-of-concept-poc)
 - [🔁 Next Phase (Post-POC)](#-next-phase-post-poc)
-
+- [Requirements Doc](https://docs.google.com/document/d/1UfFaCd0dG_t4wahqIx8YsK-uifXJxip_X0sYM0nVIfM/edit?tab=t.0#heading=h.43r11ajfbkdh)
 ---
 
 ## 🌟 Overview
