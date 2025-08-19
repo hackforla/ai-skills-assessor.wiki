@@ -1,5 +1,5 @@
 # 🧠 AI-Powered GitHub Contribution Summarizer & Skill Tagger
-**Phase:** Proof of Concept  
+**Phase:** Proof of Concept (PoC)
 **Scope:** Single GitHub repository, closed issues only  
 **Review Model:** Human-in-the-loop (HITL) review for all AI outputs
 
