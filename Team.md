@@ -4,7 +4,7 @@
    - GitHub: chinaexpert1
    - LinkedIn: 
    - Project Title: Developer, AI Lead
-   - Skill detail: Programs in Python with no JavaScript experience. Looking for pair programming.
+   - Skill detail: Programs in Python
 - Bonnie Wolfe
    - GitHub: experiementsinhonesty
    - LinkedIn: 
@@ -14,9 +14,9 @@
    - GitHub: Sandy3w
    - LinkedIn: 
    - Project Title: Developer
-   - Skill detail: 
+   - Skill detail: python development
 - Jason Uranta
    - GitHub: JasonUranta
    - LinkedIn: 
    - Project Title: Developer
-   - Skill detail: 
+   - Skill detail: python development
