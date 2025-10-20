@@ -3,7 +3,7 @@
 ### Scope:
 - Closed issues only
 - Predefined list of GitHub user handles
-- One repository
+- One repository https://github.com/hackforla/website
 - All summaries and labels are applied retroactively
 
 ### Goals:
