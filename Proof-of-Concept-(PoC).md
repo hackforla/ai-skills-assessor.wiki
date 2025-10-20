@@ -11,6 +11,9 @@
 - Validate prompt quality and labeling logic
 - Identify pain points in automated summarization and labeling
 
+### Validation:
+- Compare to the results we got by doing it manually on the dashboard and the Summary of Activity Document [PROVIDE LINKS TO BOTH]
+
 ### List of GitHub handles for the sample/test runs
 
 - JackRichman
