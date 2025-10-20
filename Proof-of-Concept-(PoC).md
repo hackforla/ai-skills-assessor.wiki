@@ -28,3 +28,5 @@
 
 ### Scripts
 - https://github.com/hackforla/ai-skills-assessor/issues/14
+- The script is here [repo_fetcher.py](https://github.com/hackforla/ai-skills-assessor/tree/mixin/issue_contributor_fetcher/repo_fetcher)
+- The config file to choose repos is [target_org.json](https://github.com/hackforla/ai-skills-assessor/tree/mixin/issue_contributor_fetcher/org_fetcher)
