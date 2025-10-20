@@ -1,4 +1,4 @@
-Summary
+# Summary
 
 ### Scope:
 - Closed issues only
@@ -18,6 +18,10 @@ Summary
 - mgodoy2023
 - Zak234
 - anonymousanemone
+
+### Lables
+- Spreadsheet Draft [Labels List](https://docs.google.com/spreadsheets/d/1Vhb-7IbRiM6xkaCykTzvOEO83XRRfe2pnZ4MQfKcCrc/edit?gid=2090229714#gid=2090229714)
+- json version
 
 ### Scripts
 - https://github.com/hackforla/ai-skills-assessor/issues/14
