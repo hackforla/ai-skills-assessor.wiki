@@ -15,10 +15,10 @@ Proof of Concept
 #### File details
 
 - fetch-issue-comments.yaml:
-  - This GitHub Actions workflow installs the necessary dependencies and runs the Python script. It's triggered either when an issue comment is created or manually from the Actions tab. I experimented with adding input fields to the manual trigger but decided to keep it simple for now and focus on getting a standard workflow up and running.
+  - This GitHub Actions workflow installs the necessary dependencies and runs the Python script. It's triggered either when an issue comment is created or manually from the Actions tab. 
 
 - fetch-issue-comments.py:
-  - This script uses the GitHub REST API to fetch all issue comments from the website repo (where the main contributor activity is). It filters the results to include only comments from the specific contributors we're targeting for this issue. I tested the script locally and confirmed it works.
+  - This script uses the GitHub REST API to fetch all issue comments from the website repo (where the main contributor activity is). It filters the results to include only comments from the specific contributors we're targeting. 
 
 - issue_comments.json:
   - This file stores the output from the Python script (about 5000 lines). It contains metadata and comment bodies from the selected contributors.
