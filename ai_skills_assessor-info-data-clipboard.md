@@ -50,12 +50,3 @@ Sort the following into relevant info to be added to the wiki.  Also, Will didn'
 
 
 
-### Repo to check their issues
-https://github.com/hackforla/website
-
-
-The overview of the project is that we will be 
-- Using the GitHub issue API, do a RESTful request of "involved:username" triggered by time (periodic), to gather issues by user,
-- Pass that big block of raw text to an LLM over an API to distill: authorship, role, and contribution
-   - Take the block of text by issue by user from Github issue API and create resume ready bullets so users can contribute on an issue by issue basis and know what skills they are acquiring.-    
-   - Compare to the Skills labels from our Internship dashboard, and provide a list of skills that apply for that user on that issues' history.
