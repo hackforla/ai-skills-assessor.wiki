@@ -5,15 +5,7 @@
 > [!NOTE]
 > Add to wiki
 
-### Resources
-- [Labels List](https://docs.google.com/spreadsheets/d/1Vhb-7IbRiM6xkaCykTzvOEO83XRRfe2pnZ4MQfKcCrc/edit?gid=2090229714#gid=2090229714)
-- GHA help
-   - [Events that trigger workflows](https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows)
-   - [HfLA's GitHub Actions Guide](https://github.com/hackforla/website/issues/6537#issuecomment-2041147335)
-   - [GitHub Actions Documentation](https://docs.github.com/en/actions)
-   - [Workflow syntax for GitHub Actions](https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions)
-   - [GitHub API](https://docs.github.com/en/rest?apiVersion=2022-11-28)
-   - [GraphQL Explorer](https://docs.github.com/en/graphql/overview/explorer)
+
 
 
 Sort the following into relevant info to be added to the wiki.  Also, Will didn't know this when he wrote it, but the script will get reused because we will likely revise and add labels, and possibly even delete labels.
