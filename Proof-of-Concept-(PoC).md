@@ -11,10 +11,13 @@ Summary
 - Validate prompt quality and labeling logic
 - Identify pain points in automated summarization and labeling
 
-#### List of GitHub handles for the sample/test runs
+### List of GitHub handles for the sample/test runs
 
 - JackRichman
 - JasonUranta
 - mgodoy2023
 - Zak234
 - anonymousanemone
+
+### Scripts
+- https://github.com/hackforla/ai-skills-assessor/issues/14
