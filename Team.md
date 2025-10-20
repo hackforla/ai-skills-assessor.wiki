@@ -15,3 +15,8 @@
    - LinkedIn: 
    - Project Title: 
    - Skill detail: 
+- Jason Uranta
+   - GitHub: 
+   - LinkedIn: 
+   - Project Title: 
+   - Skill detail: 
