@@ -56,13 +56,7 @@ Sort the following into relevant info to be added to the wiki.  Also, Will didn'
 
 
 
-#### List of GitHub handles for the sample/test runs
 
-- JackRichman
-- JasonUranta
-- mgodoy2023
-- Zak234
-- anonymousanemone
 
 ### Repo to check their issues
 https://github.com/hackforla/website
