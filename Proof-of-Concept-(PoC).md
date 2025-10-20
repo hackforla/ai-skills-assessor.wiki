@@ -30,3 +30,4 @@
 - https://github.com/hackforla/ai-skills-assessor/issues/14
 - The script is here [repo_fetcher.py](https://github.com/hackforla/ai-skills-assessor/tree/mixin/issue_contributor_fetcher/repo_fetcher)
 - The config file to choose repos is [target_org.json](https://github.com/hackforla/ai-skills-assessor/tree/mixin/issue_contributor_fetcher/org_fetcher)
+- [Script: Fetch-GitHub-issue-comments-for-specified-GitHub-Handles](https://github.com/hackforla/ai-skills-assessor/wiki/Script-%E2%80%90-Fetch-GitHub-issue-comments-for-specified-GitHub-Handles)
