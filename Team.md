@@ -3,7 +3,7 @@
 - Andrew Taylor
    - GitHub: chinaexpert1
    - LinkedIn: 
-   - Project Title:
+   - Project Title: Developer, AI Lead
    - Skill detail: Programs in Python with no JavaScript experience. Looking for pair programming.
 - Bonnie Wolfe
    - GitHub: experiementsinhonesty
@@ -11,12 +11,12 @@
    - Project Title: Product Manager 
    - Skill detail: some JavaScript programming
 - Sandy Wang 
-   - GitHub: sandy3w
+   - GitHub: Sandy3w
    - LinkedIn: 
-   - Project Title: 
+   - Project Title: Developer
    - Skill detail: 
 - Jason Uranta
-   - GitHub: 
+   - GitHub: JasonUranta
    - LinkedIn: 
-   - Project Title: 
+   - Project Title: Developer
    - Skill detail: 
