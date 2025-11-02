@@ -21,10 +21,11 @@ The following folders and files were created with intentions of being added the 
   - This GitHub Actions workflow installs all required dependencies, checks for a GitHub token, and runs the Python script to fetch issue and pull request contributions. It's triggered manually from the Actions tab and uploads the results as a CSV artifact.
 
 - ai-skills-assessor/issue_contributor_fetcher/poc_repo_fetcher/poc_repo_fetcher.py:
-  - This script uses the GitHub REST API to fetch all issues and contributions specified users have made to specified repos (where both parameters are set in the json file).
+  - This script uses the GitHub REST API to fetch all issues and contributions specified users have made to specified repos (where both parameters are set in the json file). If no users are inputted, the script will return all issues and PR for the specifed repo.
+
 - issue_comments.json:
   - This file stores the input needed for the Python script. It includes two fields, repo and users (optional), which is then read by the Python script to either:
-1. Return all issues and PR contributions for the specified repo (if users is not specified).
+1. Return all issues and PR for the specified repo (if users is not specified).
 2. Return all issues and PR contributions for the specified repo and user (when users is specified).
 
 The file must be formatted as following:
