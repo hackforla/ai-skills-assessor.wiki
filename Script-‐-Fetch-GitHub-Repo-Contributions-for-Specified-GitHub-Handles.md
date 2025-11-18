@@ -23,7 +23,7 @@ Note: The following folders/files were created initially but are no longer used 
 - ai-skills-assessor/issue_contributor_fetcher/poc_repo_fetcher/poc_repo_fetcher.py:
   - This Python script uses the GitHub REST API to fetch issues and PR contributions for the users specified in the JSON config. If no users are provided, it fetches all issues and PRs for the specified repository.
 
-- issue_comments.json:
+- poc_target_repo.json:
   - This JSON file provides input for the script with the following fields:
     - repo (required): "repo-owner/repo-name"
     - users (optional): a list of GitHub usernames to filter by
